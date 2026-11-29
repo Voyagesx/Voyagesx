@@ -7,7 +7,7 @@ Always eager to learn, take on new challenges, continuously improve technical sk
 
 On the lookout for an internship🔍
 
-#Technical Skills
+# Technical Skills
 
 Penetration Testing: Reconnaissance, Scanning, Enumeration, Vulnerability Assessment, Exploitation, Privilege Escalation, Post-Exploitation, Reporting.
 
