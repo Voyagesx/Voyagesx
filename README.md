@@ -11,7 +11,7 @@ On the lookout for an internship🔍
 
 Penetration Testing: Reconnaissance, Scanning, Enumeration, Vulnerability Assessment, Exploitation, Privilege Escalation, Post-Exploitation, Reporting.
 
-Security Opertaions: Security Monitoring, SIEM,  Log Analysis, Network Traffic Analysis, Windows Event Log Analysis, Log Investigation, Threat Hunting, Elastic Stack.
+Security Opertaions: Security Monitoring, SIEM,  Log Analysis, Network Traffic Analysis, Windows Event Log Analysis, Log Investigation, Threat Hunting.
 
 Mobile Security: Mobile Penetration Testing, APK Analysis, Static Analysis, Vulnerability Validation.
 
