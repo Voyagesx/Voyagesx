@@ -9,9 +9,7 @@ On the lookout for an internship🔍
 
 # Technical Skills
 
-Penetration Testing: Reconnaissance, Scanning, Enumeration, Vulnerability Assessment, Exploitation, Privilege Escalation, Post-Exploitation, Reporting.
-
-Security Opertaions: Security Monitoring, SIEM,  Log Analysis, Network Traffic Analysis, Windows Event Log Analysis, Log Investigation, Threat Hunting.
+Penetration Testing: Reconnaissance, Scanning, Enumeration, Vulnerability Assessment, Exploitation, Privilege Escalation, Post-Exploitation.
 
 Mobile Security: Mobile Penetration Testing, APK Analysis, Static Analysis, Vulnerability Validation.
 
